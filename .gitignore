@@ -1,0 +1,33 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.env
+.venv/
+test-results/
+.pytest_cache/
+.coverage
+coverage/
+playwright-report/
+.env.*
+!.env.example
+*.log
+.vscode/
+venv/
+*.tsbuildinfo
+.DS_Store
+
+# Only implementation notes are public under docs.
+/docs/*
+!/docs/implementation-notes.md
+
+# Local credentials and tool configuration
+.npmrc
+.pypirc
+.pgpass
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
